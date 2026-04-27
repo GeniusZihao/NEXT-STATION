@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>881</width>
+    <height>602</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="TitleLabel" name="wellcome_label">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>0</y>
+     <width>901</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>新增内容(V1.1与V1.1.1)</string>
+   </property>
+  </widget>
+  <widget class="SubtitleLabel" name="cdkey_time_label">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>50</y>
+     <width>641</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>重大更新</string>
+   </property>
+  </widget>
+  <widget class="BodyLabel" name="label_2">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>80</y>
+     <width>861</width>
+     <height>151</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>【全新设置页面】
+采用分类系统与面包屑导航重新设计的设置页面！
+【新增性能面板】
+自动化配置，能够自动启动游戏、自动运行Ultimate Extras！
+【密码保护功能】
+加密资源文件，密码保护账户，再也不怕数据丢失！
+
+增加了新增内容页面。</string>
+   </property>
+  </widget>
+  <widget class="SubtitleLabel" name="cdkey_time_label_2">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>230</y>
+     <width>641</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>优化与改进</string>
+   </property>
+  </widget>
+  <widget class="BodyLabel" name="label_3">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>260</y>
+     <width>861</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>优化性能与安全性，改进代码结构整洁性，优化部分文本内容，时间同步器增加了批处理(.bat)二重保险。</string>
+   </property>
+  </widget>
+  <widget class="SubtitleLabel" name="cdkey_time_label_3">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>290</y>
+     <width>641</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>修复</string>
+   </property>
+  </widget>
+  <widget class="BodyLabel" name="label_4">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>320</y>
+     <width>861</width>
+     <height>91</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>修复了在部分设备上无法启动Minecraft的问题。
+修复了管理页面(ManagePage)图标不显示的问题。
+修复了时间同步器无法正常工作的问题。
+修复了启动时可能会产生“仅能完成部分Read Process Memory或Write Process Memory请求。”的问题。
+修复了登录管理员账户后密码框不会清空的问题。</string>
+   </property>
+  </widget>
+  <widget class="SubtitleLabel" name="cdkey_time_label_4">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>420</y>
+     <width>641</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>修复与优化(V1.1.1)</string>
+   </property>
+  </widget>
+  <widget class="BodyLabel" name="label_5">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>450</y>
+     <width>861</width>
+     <height>81</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>【严重】继续修复在部分设备上无法启动Minecraft的问题。
+【重要】继续修复时间同步器无法正常工作的问题。
+【普通】修复了关于页面(InfoPage)版本信息不正确的问题。
+【游戏支持】预支持植物大战僵尸(PVZ)。</string>
+   </property>
+  </widget>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>BodyLabel</class>
+   <extends>QLabel</extends>
+   <header>qfluentwidgets</header>
+  </customwidget>
+  <customwidget>
+   <class>TitleLabel</class>
+   <extends>QLabel</extends>
+   <header>qfluentwidgets</header>
+  </customwidget>
+  <customwidget>
+   <class>SubtitleLabel</class>
+   <extends>QLabel</extends>
+   <header>qfluentwidgets</header>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,0 +1,69 @@
+[17:25:16.705] <主线程> [Start] 程序版本：正式版 2.12.6.2 (391)
+[17:25:16.711] <主线程> [Start] 识别码：3BB6-4BBD-E136-417E，已解锁反馈主题
+[17:25:16.711] <主线程> [Start] 程序路径：C:\Users\*****\Documents\Python编程\test\NEXT STUDIOS\Program Files\NEXT STATION\Resource Files\Games\Minecraft\Plain Craft Launcher 2.exe
+[17:25:16.713] <主线程> [Start] 系统编码：gb2312 (936, GBK=True)
+[17:25:16.715] <主线程> [Start] 管理员权限：False
+[17:25:16.715] <主线程> [Start] 第一阶段加载用时：214 ms
+[17:25:17.257] <主线程> [Start] 版本号从 383 升高到 391
+[17:25:17.261] <主线程> [Start] 最高版本号从 389 升高到 391
+[17:25:17.321] <主线程> [UI] 刷新主题：0
+[17:25:17.415] <主线程> [Loader] 加载器 Minecraft Folder List 状态改变：Loading
+[17:25:17.417] <主线程> [Start] 第二阶段加载用时：682 ms
+[17:25:17.429] <L/Minecraft Folder List> [Loader] 加载器 Minecraft Folder List 状态改变：Finished
+[17:25:18.311] <主线程> [FormMain] 从设置更新背景图片与标题栏样式
+[17:25:18.492] <主线程> [System] 窗口已置顶，位置：(318.4, 136.8), 900 x 550.4
+[17:25:18.508] <Animation> [Animation] 动画线程开始
+[17:25:18.508] <主线程> [Start] 第三阶段加载用时：211 ms
+[17:25:18.515] <初始化> [Start] 加载 DLL：Newtonsoft.Json
+[17:25:18.517] <初始化> [System] 获取资源：Newtonsoft.Json
+[17:25:18.553] <Version Check> [Minecraft] 当前选择的 Minecraft 文件夹：C:\Users\*****\AppData\Roaming\.minecraft\
+[17:25:19.116] <主线程> [Loader] 加载器 Loader Skin Legacy 状态改变：Loading
+[17:25:19.126] <L/Loader Skin Legacy> [Loader] 加载器 Loader Skin Legacy 状态改变：Finished
+[17:25:19.237] <初始化> [Java] 缓存中有 4 个可用的 Java：
+[17:25:19.237] <初始化> [Java]  - JRE 8 (8.0.51)：C:\Users\*****\AppData\Roaming\.minecraft\runtime\jre-legacy\bin\
+[17:25:19.237] <初始化> [Java]  - JDK 17 (17.0.17)：C:\Program Files\Eclipse Adoptium\jdk-17.0.17.10-hotspot\bin\
+[17:25:19.237] <初始化> [Java]  - JDK 21 (21.0.7)：C:\Users\*****\AppData\Roaming\.minecraft\runtime\java-runtime-delta\bin\
+[17:25:19.237] <初始化> [Java]  - JDK 25 (25.0.1)：C:\Users\*****\AppData\Roaming\.minecraft\runtime\java-runtime-epsilon\bin\
+[17:25:19.299] <主线程> [Animation] 两个动画帧间隔 712 ms
+[17:25:19.324] <主线程> [Page] 实例化：清空主页 UI，来源为空
+[17:25:19.324] <主线程> [Animation] 两个动画帧间隔 101 ms
+[17:25:19.324] <主线程> [System] DPI：120，系统版本：Microsoft Windows NT 10.0.26220.0，PCL 位置：C:\Users\*****\Documents\Python编程\test\NEXT STUDIOS\Program Files\NEXT STATION\Resource Files\Games\Minecraft\Plain Craft Launcher 2.exe
+[17:25:19.341] <主线程> [Skin] 载入头像成功：Loader Skin Legacy
+[17:25:19.342] <初始化> [Loader] 加载器 DlClientList Mojang 状态改变：Loading
+[17:25:19.343] <初始化> [Loader] 加载器 PCL 配置更新 状态改变：Loading
+[17:25:19.347] <TryClearTaskTemp> [System] 开始清理任务缓存文件夹
+[17:25:19.355] <TryClearTaskTemp> [System] 已清理任务缓存文件夹
+[17:25:19.358] <Telemetry> [System] 匿名数据上报：启动
+[17:25:19.358] <L/DlClientList Mojang> [Net] 发起网络请求（GET，https://launchermeta.mojang.com/mc/game/version_manifest.json），最大超时 10000
+[17:25:19.361] <主线程> [Launch] 当前选择的 Minecraft 版本：C:\Users\*****\AppData\Roaming\.minecraft\versions\25w14craftmine\
+[17:25:19.364] <L/DlClientList Mojang> [Start] 加载 DLL：CacheCow.Client.FileStore
+[17:25:19.364] <L/DlClientList Mojang> [System] 获取资源：CacheCow.Client.FileStore
+[17:25:19.382] <主线程> [Minecraft] 启动按钮：Minecraft 版本：C:\Users\*****\AppData\Roaming\.minecraft\versions\25w14craftmine\
+[17:25:19.392] <L/PCL 配置更新> [Server] 已读取本地缓存的配置：29
+[17:25:19.392] <L/PCL 配置更新> [Net] 发起网络请求（GET，https://pcl2-server-1253424809.file.myqcloud.com/notice.cfg{CDN}），最大超时 10000
+[17:25:19.392] <主线程> [Loader] 加载器 登录 状态改变：Loading
+[17:25:19.398] <L/登录> [Launch] 登录加载已开始
+[17:25:19.400] <L/登录> [Loader] 加载器 Loader Login Legacy 状态改变：Loading
+[17:25:19.401] <L/Loader Login Legacy> [Launch] 登录方式：离线（tczh）
+[17:25:19.407] <L/Loader Login Legacy> [Loader] 加载器 Loader Login Legacy 状态改变：Finished
+[17:25:19.413] <L/登录> [Launch] 登录加载已结束
+[17:25:19.413] <L/登录> [Loader] 加载器 登录 状态改变：Finished
+[17:25:19.418] <主线程> [Control] 普通弹窗：PCL 已更新至正式版 2.12.6.2
+· 修复：会为部分 Forge / NeoForge 选择不支持的 Java
+· 修复了 4 个 Bug，详见完整更新日志
+[17:25:19.438] <L/DlClientList Mojang> [Start] 加载 DLL：CacheCow.Common
+[17:25:19.439] <L/DlClientList Mojang> [System] 获取资源：CacheCow.Common
+[17:25:19.550] <L/DlClientList Mojang> [Start] 加载 DLL：CacheCow.Client
+[17:25:19.550] <L/DlClientList Mojang> [System] 获取资源：CacheCow.Client
+[17:25:20.160] <L/PCL 配置更新> [Server] 本地公告编号：208，服务器公告：208|390|391|5|23，无需更新
+[17:25:20.163] <L/PCL 配置更新> [Server] 复制自身为最新正式版：版本号升高到 391
+[17:25:20.263] <L/PCL 配置更新> [Loader] 加载器 PCL 配置更新 状态改变：Finished
+[17:25:20.467] <主线程> [Start] 加载 DLL：System.Net.Http.Formatting
+[17:25:20.467] <主线程> [System] 获取资源：System.Net.Http.Formatting
+[17:25:20.903] <L/DlClientList Mojang> [Download] Mojang 官方源加载耗时：1551ms，可优先使用官方源
+[17:25:20.943] <L/DlClientList Mojang> [Loader] 加载器 DlClientList Mojang 状态改变：Finished
+[17:25:28.840] <主线程> [Control] 按下按钮：确定
+[17:25:28.842] <UpdateLog Output> [Control] 普通弹框返回：1
+[17:25:33.376] <主线程> [Control] 按下图标按钮：BtnTitleClose
+[17:25:33.382] <主线程> [System] 收到关闭指令
+[17:25:33.618] <主线程> [System] 程序已退出，返回值：Success

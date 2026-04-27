@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>881</width>
+    <height>602</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="TitleLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>0</y>
+     <width>721</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>插件</string>
+   </property>
+  </widget>
+  <widget class="BodyLabel" name="cdkey_time_label_3">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>50</y>
+     <width>841</width>
+     <height>61</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>好吧，我承认这是我画的一个大饼。还是一个巨大的大饼。得了，别说有没有人开发插件了，插件功能能不能实现都
+不一定。不过，这毕竟是一个美好愿景。虽然不一定能实现（bushi。好了，就说到这吧，以后说不定大家能享受到
+更多好用的功能呢，Good Bye！</string>
+   </property>
+  </widget>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>TitleLabel</class>
+   <extends>QLabel</extends>
+   <header>qfluentwidgets</header>
+  </customwidget>
+  <customwidget>
+   <class>BodyLabel</class>
+   <extends>QLabel</extends>
+   <header>qfluentwidgets</header>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>

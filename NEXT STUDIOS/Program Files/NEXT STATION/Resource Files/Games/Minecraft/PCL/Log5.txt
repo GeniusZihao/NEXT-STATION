@@ -1,0 +1,167 @@
+[17:23:44.783] <主线程> [Start] 程序版本：Release 2.12.3 (383)
+[17:23:44.791] <主线程> [Start] 识别码：3BB6-4BBD-E136-417E，已解锁反馈主题
+[17:23:44.791] <主线程> [Start] 程序路径：C:\Users\*****\Documents\Python编程\test\NEXT STUDIOS\Program Files\NEXT STATION\Resource Files\Games\Minecraft\Plain Craft Launcher 2.exe
+[17:23:44.793] <主线程> [Start] 系统编码：gb2312 (936, GBK=True)
+[17:23:44.794] <主线程> [Start] 管理员权限：False
+[17:23:44.865] <主线程> [Start] 第一阶段加载用时：387 ms
+[17:23:45.575] <主线程> [UI] 刷新主题：0
+[17:23:45.932] <主线程> [Loader] 加载器 Minecraft Folder List 状态改变：Loading
+[17:23:45.935] <主线程> [Start] 第二阶段加载用时：1041 ms
+[17:23:45.969] <L/Minecraft Folder List> [Loader] 加载器 Minecraft Folder List 状态改变：Finished
+[17:23:47.078] <主线程> [System] 窗口已置顶，位置：(318.4, 136.8), 900 x 550.4
+[17:23:47.093] <Animation> [Animation] 动画线程开始
+[17:23:47.093] <主线程> [Start] 第三阶段加载用时：296 ms
+[17:23:47.102] <初始化> [Start] 加载 DLL：Newtonsoft.Json
+[17:23:47.102] <初始化> [System] 获取资源：Newtonsoft.Json
+[17:23:47.128] <Version Check> [Launch] Minecraft 文件夹：C:\Users\*****\AppData\Roaming\.minecraft\
+[17:23:47.432] <主线程> [Loader] 加载器 Loader Skin Legacy 状态改变：Loading
+[17:23:47.442] <L/Loader Skin Legacy> [Loader] 加载器 Loader Skin Legacy 状态改变：Finished
+[17:23:47.450] <初始化> [Java] 缓存中有 4 个可用的 Java：
+[17:23:47.452] <初始化> [Java]  - JRE 8 (8.0.51)：C:\Users\*****\AppData\Roaming\.minecraft\runtime\jre-legacy\bin\
+[17:23:47.452] <初始化> [Java]  - JDK 17 (17.0.17)：C:\Program Files\Eclipse Adoptium\jdk-17.0.17.10-hotspot\bin\
+[17:23:47.452] <初始化> [Java]  - JDK 21 (21.0.7)：C:\Users\*****\AppData\Roaming\.minecraft\runtime\java-runtime-delta\bin\
+[17:23:47.452] <初始化> [Java]  - JDK 25 (25.0.1)：C:\Users\*****\AppData\Roaming\.minecraft\runtime\java-runtime-epsilon\bin\
+[17:23:47.517] <主线程> [Animation] 两个动画帧间隔 370 ms
+[17:23:47.546] <主线程> [Page] 实例化：清空主页 UI，来源为空
+[17:23:47.558] <初始化> [Loader] 加载器 DlClientList Mojang 状态改变：Loading
+[17:23:47.561] <初始化> [Loader] 加载器 PCL 配置更新 状态改变：Loading
+[17:23:47.565] <TryClearTaskTemp> [System] 开始清理任务缓存文件夹
+[17:23:47.568] <TryClearTaskTemp> [System] 已清理任务缓存文件夹
+[17:23:47.571] <L/DlClientList Mojang> [Net] 发起网络请求（GET，https://launchermeta.mojang.com/mc/game/version_manifest.json），最大超时 10000
+[17:23:47.572] <Telemetry> [System] 匿名数据上报：启动
+[17:23:47.576] <L/DlClientList Mojang> [Start] 加载 DLL：CacheCow.Client.FileStore
+[17:23:47.577] <L/DlClientList Mojang> [System] 获取资源：CacheCow.Client.FileStore
+[17:23:47.578] <主线程> [Skin] 载入头像成功：Loader Skin Legacy
+[17:23:47.583] <L/DlClientList Mojang> [Start] 加载 DLL：CacheCow.Common
+[17:23:47.583] <L/DlClientList Mojang> [System] 获取资源：CacheCow.Common
+[17:23:47.587] <L/PCL 配置更新> [Server] 已读取本地缓存的配置：29
+[17:23:47.587] <L/PCL 配置更新> [Net] 发起网络请求（GET，https://pcl2-server-1253424809.file.myqcloud.com/notice.cfg{CDN}），最大超时 10000
+[17:23:47.587] <L/DlClientList Mojang> [Start] 加载 DLL：CacheCow.Client
+[17:23:47.587] <L/DlClientList Mojang> [System] 获取资源：CacheCow.Client
+[17:23:47.592] <主线程> [Minecraft] 启动按钮：Minecraft 版本：C:\Users\*****\AppData\Roaming\.minecraft\versions\1.21.11-Fabric 0.18.3\
+[17:23:47.608] <主线程> [Loader] 加载器 登录 状态改变：Loading
+[17:23:47.614] <L/登录> [Launch] 登录加载已开始
+[17:23:47.616] <L/登录> [Loader] 加载器 Loader Login Legacy 状态改变：Loading
+[17:23:47.621] <L/Loader Login Legacy> [Launch] 登录方式：离线（tczh）
+[17:23:47.625] <L/Loader Login Legacy> [Loader] 加载器 Loader Login Legacy 状态改变：Finished
+[17:23:47.632] <L/登录> [Launch] 登录加载已结束
+[17:23:47.632] <L/登录> [Loader] 加载器 登录 状态改变：Finished
+[17:23:47.835] <主线程> [System] DPI：120，系统版本：Microsoft Windows NT 10.0.26220.0，PCL 位置：C:\Users\*****\Documents\Python编程\test\NEXT STUDIOS\Program Files\NEXT STATION\Resource Files\Games\Minecraft\Plain Craft Launcher 2.exe
+[17:23:49.745] <主线程> [Control] 按下单选按钮：更多
+[17:23:49.906] <主线程> [Loader] 加载器 Help Page 状态改变：Loading
+[17:23:49.936] <主线程> [Control] 切换主要页面：Other, -1
+[17:23:49.938] <主线程> [Animation] 两个动画帧间隔 191 ms
+[17:23:50.043] <L/Help Page> [System] 获取资源：Help
+[17:23:50.282] <L/Help Page> [Help] 已解压内置帮助文件，目前状态：True
+[17:23:50.282] <L/Help Page> [Help] 已扫描 PCL 文件夹下的帮助文件，目前总计 0 条
+[17:23:50.290] <L/Help Page> [Help] 已扫描缓存文件夹下的帮助文件，目前总计 40 条
+[17:23:50.439] <L/Help Page> [Loader] 加载器 Help Page 状态改变：Finished
+[17:23:50.469] <主线程> [Report] FPS 0, 动画 8, 下载中 0（0 B/s）
+[17:23:51.400] <主线程> [Animation] 两个动画帧间隔 164 ms
+[17:23:55.987] <主线程> [Control] 按下单选按钮：设置
+[17:23:56.159] <主线程> [Control] 切换主要页面：Setup, -1
+[17:23:56.162] <主线程> [Animation] 两个动画帧间隔 171 ms
+[17:23:57.652] <L/DlClientList Mojang> DNS 解析失败（launchermeta.mojang.com）：你的网络环境不佳，请稍后再试，或使用 VPN 改善网络环境。
+
+————————————
+详细错误信息：
+DNS 解析超时
+   在 PCL.ModNet.DNSLookup(HttpRequestMessage Request, CancellationToken CancelToken)
+   错误类型：System.TimeoutException
+[17:23:57.652] <L/PCL 配置更新> DNS 解析失败（pcl2-server-1253424809.file.myqcloud.com）：你的网络环境不佳，请稍后再试，或使用 VPN 改善网络环境。
+
+————————————
+详细错误信息：
+DNS 解析超时
+   在 PCL.ModNet.DNSLookup(HttpRequestMessage Request, CancellationToken CancelToken)
+   错误类型：System.TimeoutException
+[17:23:57.754] <L/PCL 配置更新> 网络请求失败：你的网络环境不佳，请稍后再试，或使用 VPN 改善网络环境。
+
+————————————
+详细错误信息：
+连接服务器超时，请稍后再试，或使用 VPN 改善网络环境（GET, https://pcl2-server-1253424809.file.myqcloud.com/notice.cfg?sign=1775208228-5a5f56e0-0-7cd41792166eb5fbe841adbf5e31c7da，IP：）
+   在 PCL.ModNet.SendRequest(String Url, HttpMethod Method, Object Content, Dictionary`2 Headers, Boolean SimulateBrowserHeaders, Int32 Timeout, Encoding Encoding)
+   在 PCL.ModNet.NetRequestByClient(String Url, HttpMethod Method, Object Content, String ContentType, String Accept, Int32 Timeout, String[,] Headers, Boolean RequireJson, Encoding Encoding, Boolean SimulateBrowserHeaders, Boolean MakeLog)
+   错误类型：System.Net.WebException
+[17:23:57.754] <L/DlClientList Mojang> 网络请求失败：你的网络环境不佳，请稍后再试，或使用 VPN 改善网络环境。
+
+————————————
+详细错误信息：
+连接服务器超时，请稍后再试，或使用 VPN 改善网络环境（GET, https://launchermeta.mojang.com/mc/game/version_manifest.json，IP：）
+   在 PCL.ModNet.SendRequest(String Url, HttpMethod Method, Object Content, Dictionary`2 Headers, Boolean SimulateBrowserHeaders, Int32 Timeout, Encoding Encoding)
+   在 PCL.ModNet.NetRequestByClient(String Url, HttpMethod Method, Object Content, String ContentType, String Accept, Int32 Timeout, String[,] Headers, Boolean RequireJson, Encoding Encoding, Boolean SimulateBrowserHeaders, Boolean MakeLog)
+   错误类型：System.Net.WebException
+[17:23:58.254] <L/DlClientList Mojang> [Net] 发起网络请求（GET，https://launchermeta.mojang.com/mc/game/version_manifest.json），最大超时 30000
+[17:23:58.254] <L/PCL 配置更新> [Net] 发起网络请求（GET，https://pcl2-server-1253424809.file.myqcloud.com/notice.cfg{CDN}），最大超时 30000
+[17:23:58.477] <L/PCL 配置更新> [Server] 本地公告编号：206，服务器公告：208|390|391|5|23，需更新
+[17:23:58.480] <L/PCL 配置更新> [Net] 发起网络请求（GET，https://pcl2-server-1253424809.file.myqcloud.com/notice.json{CDN}），最大超时 10000
+[17:23:58.519] <L/PCL 配置更新> [Server] 重要等级 0，更新公告 True
+[17:23:58.521] <L/PCL 配置更新> [System] 更新已开始，静默：True
+[17:23:58.521] <L/PCL 配置更新> [Server] 重要等级 1，更新公告 True
+[17:23:58.521] <L/PCL 配置更新> [Loader] 加载器 PCL 配置更新 状态改变：Finished
+[17:23:58.536] <主线程> [Loader] 加载器 启动器更新 状态改变：Loading
+[17:23:58.547] <Invoke 344> [Loader] 加载器 下载更新文件 状态改变：Loading
+[17:23:58.560] <L/下载 341> [Net] 开始清理下载缓存
+[17:23:58.565] <L/下载 341> [Net] 下载缓存已清理
+[17:23:58.608] <下载 341/340/345#> [Download] Update.zip：开始，起始点 0，https://github.com/Meloong-Git/PCL/raw/main/%E6%9C%80%E6%96%B0%E6%AD%A3%E5%BC%8F%E7%89%88.zip
+[17:23:58.710] <主线程> [Start] 加载 DLL：System.Net.Http.Formatting
+[17:23:58.710] <主线程> [System] 获取资源：System.Net.Http.Formatting
+[17:23:58.726] <主线程> [Control] 展开卡片：高级选项
+[17:23:58.849] <L/DlClientList Mojang> [Download] Mojang 官方源加载耗时：11283ms，不优先使用官方源
+[17:23:58.879] <L/DlClientList Mojang> [Loader] 加载器 DlClientList Mojang 状态改变：Finished
+[17:24:01.292] <主线程> [Control] 按下单选列表项：其他
+[17:24:02.213] <下载 341/340/345#> [Download] Update.zip：文件大小 2451948（2.34 M）
+[17:24:02.262] <NetManager StatRefresher> [Download] 速度下限已提升到 281 K
+[17:24:02.363] <NetManager StatRefresher> [Download] 速度下限已提升到 1.47 M
+[17:24:02.436] <下载 341/340/345#> [Download] Update.zip：已完成
+[17:24:02.440] <下载 341/340/345#> [Loader] 加载器 下载更新文件 状态改变：Finished
+[17:24:02.445] <下载 341/340/345#> [Loader] 加载器 安装更新 状态改变：Loading
+[17:24:02.452] <L/安装更新> [System] 无需清理目标更新文件：C:\Users\*****\Documents\Python编程\test\NEXT STUDIOS\Program Files\NEXT STATION\Resource Files\Games\Minecraft\PCL\Plain Craft Launcher 2.exe
+[17:24:02.463] <NetManager StatRefresher> [Download] 速度下限已提升到 1.98 M
+[17:24:02.571] <L/安装更新> [System] 更新文件解压完成
+[17:24:02.573] <L/安装更新> [Loader] 加载器 安装更新 状态改变：Finished
+[17:24:02.574] <L/安装更新> [Loader] 加载器 启动器更新 状态改变：Finished
+[17:24:03.243] <主线程> [Animation] 两个动画帧间隔 108 ms
+[17:24:04.204] <主线程> [Control] 按下按钮：检查更新
+[17:24:04.212] <Invoke 475> [Loader] 加载器 PCL 配置更新 状态改变：Loading
+[17:24:04.216] <L/PCL 配置更新> [Server] 已读取本地缓存的配置：29
+[17:24:04.216] <L/PCL 配置更新> [Net] 发起网络请求（GET，https://pcl2-server-1253424809.file.myqcloud.com/notice.cfg{CDN}），最大超时 10000
+[17:24:04.241] <L/PCL 配置更新> [Server] 本地公告编号：208，服务器公告：208|390|391|5|23，无需更新
+[17:24:04.248] <L/PCL 配置更新> [Server] 重要等级 0，更新公告 True
+[17:24:04.248] <L/PCL 配置更新> [System] 更新已开始，静默：True
+[17:24:04.249] <L/PCL 配置更新> [Loader] 加载器 PCL 配置更新 状态改变：Finished
+[17:24:04.255] <主线程> [Loader] 加载器 启动器更新 状态改变：Loading
+[17:24:04.256] <Invoke 481> [Loader] 加载器 下载更新文件 状态改变：Loading
+[17:24:04.262] <主线程> [UI] 弹出提示：正在检查更新，请稍候！
+[17:24:04.270] <下载 478/477/485#> [Download] Update.zip：开始，起始点 0，https://github.com/Meloong-Git/PCL/raw/main/%E6%9C%80%E6%96%B0%E6%AD%A3%E5%BC%8F%E7%89%88.zip
+[17:24:04.347] <主线程> [Control] 普通弹窗：发现更新！
+发现启动器更新，是否立即下载？
+[17:24:04.355] <主线程> [Report] FPS 0, 动画 8, 下载中 1（570 K/s）
+[17:24:05.096] <主线程> [Report] FPS 0, 动画 2, 下载中 1（160 K/s）
+[17:24:05.611] <主线程> [Control] 按下按钮：更新！冲！
+[17:24:05.614] <Invoke 475> [Control] 普通弹框返回：1
+[17:24:05.618] <Invoke 475> [System] 更新程序启动，参数：--update 65756 "Plain Craft Launcher 2.exe" "Plain Craft Launcher 2.exe" True
+[17:24:05.624] <Invoke 475> [System] 启动进程：C:\Users\*****\Documents\Python编程\test\NEXT STUDIOS\Program Files\NEXT STATION\Resource Files\Games\Minecraft\PCL\Plain Craft Launcher 2.exe --update 65756 "Plain Craft Launcher 2.exe" "Plain Craft Launcher 2.exe" True
+[17:24:05.629] <主线程> [UI] 弹出提示：PCL 正在下载更新，更新结束时将自动重启，请稍候！
+[17:24:06.048] <Invoke 475> 自动更新时触发 Win32 错误，疑似被拦截：无法成功完成操作，因为文件包含病毒或潜在的垃圾软件。
+   在 System.Diagnostics.Process.StartWithShellExecuteEx(ProcessStartInfo startInfo)
+   在 System.Diagnostics.Process.Start(ProcessStartInfo startInfo)
+   在 PCL.ModSecret.UpdateRestart(Boolean TriggerRestartAndByEnd)
+   错误类型：System.ComponentModel.Win32Exception
+[17:24:06.092] <主线程> [Control] 普通弹窗：更新失败
+由于被 Windows 安全中心拦截，或者存在权限问题，导致 PCL 无法更新。
+请将 PCL 所在文件夹加入白名单，或者手动用 C:\Users\*****\Documents\Python编程\test\NEXT STUDIOS\Program Files\NEXT STATION\Resource Files\Games\Minecraft\PCL\Plain Craft Launcher 2.exe 替换当前文件！
+[17:24:06.134] <下载 478/477/485#> [Download] Update.zip：文件大小 2451948（2.34 M）
+[17:24:06.360] <下载 478/477/485#> [Download] Update.zip：已完成
+[17:24:06.360] <下载 478/477/485#> [Loader] 加载器 下载更新文件 状态改变：Finished
+[17:24:06.360] <下载 478/477/485#> [Loader] 加载器 安装更新 状态改变：Loading
+[17:24:06.362] <NetManager StatRefresher> [Download] 速度下限已提升到 1.99 M
+[17:24:07.952] <L/安装更新> [System] 已清理存在的更新文件：C:\Users\*****\Documents\Python编程\test\NEXT STUDIOS\Program Files\NEXT STATION\Resource Files\Games\Minecraft\PCL\Plain Craft Launcher 2.exe
+[17:24:08.057] <L/安装更新> [System] 更新文件解压完成
+[17:24:08.057] <L/安装更新> [System] 更新程序启动，参数：--update 65756 "Plain Craft Launcher 2.exe" "Plain Craft Launcher 2.exe" True
+[17:24:08.059] <L/安装更新> [System] 启动进程：C:\Users\*****\Documents\Python编程\test\NEXT STUDIOS\Program Files\NEXT STATION\Resource Files\Games\Minecraft\PCL\Plain Craft Launcher 2.exe --update 65756 "Plain Craft Launcher 2.exe" "Plain Craft Launcher 2.exe" True
+[17:24:08.801] <主线程> [System] 收到关闭指令
+[17:24:08.801] <L/安装更新> [System] 已由于更新强制结束程序
+[17:24:08.801] <L/安装更新> [Loader] 加载器 安装更新 状态改变：Finished
+[17:24:08.801] <L/安装更新> [Loader] 加载器 启动器更新 状态改变：Finished
+[17:24:09.058] <主线程> [System] 程序已退出，返回值：Success

@@ -1,0 +1,115 @@
+[17:24:43.757] <主线程> [Start] 程序版本：Release 2.12.3 (383)
+[17:24:43.763] <主线程> [Start] 识别码：3BB6-4BBD-E136-417E，已解锁反馈主题
+[17:24:43.763] <主线程> [Start] 程序路径：C:\Users\*****\Documents\Python编程\test\NEXT STUDIOS\Program Files\NEXT STATION\Resource Files\Games\Minecraft\Plain Craft Launcher 2.exe
+[17:24:43.764] <主线程> [Start] 系统编码：gb2312 (936, GBK=True)
+[17:24:43.766] <主线程> [Start] 管理员权限：False
+[17:24:43.833] <主线程> [Start] 第一阶段加载用时：299 ms
+[17:24:44.501] <主线程> [UI] 刷新主题：0
+[17:24:44.590] <主线程> [Loader] 加载器 Minecraft Folder List 状态改变：Loading
+[17:24:44.590] <主线程> [Start] 第二阶段加载用时：738 ms
+[17:24:44.605] <L/Minecraft Folder List> [Loader] 加载器 Minecraft Folder List 状态改变：Finished
+[17:24:45.392] <主线程> [System] 窗口已置顶，位置：(318.4, 136.8), 900 x 550.4
+[17:24:45.406] <Animation> [Animation] 动画线程开始
+[17:24:45.407] <主线程> [Start] 第三阶段加载用时：197 ms
+[17:24:45.411] <初始化> [Start] 加载 DLL：Newtonsoft.Json
+[17:24:45.411] <初始化> [System] 获取资源：Newtonsoft.Json
+[17:24:45.440] <Version Check> [Launch] Minecraft 文件夹：C:\Users\*****\AppData\Roaming\.minecraft\
+[17:24:45.637] <主线程> [Loader] 加载器 Loader Skin Legacy 状态改变：Loading
+[17:24:45.644] <L/Loader Skin Legacy> [Loader] 加载器 Loader Skin Legacy 状态改变：Finished
+[17:24:45.715] <主线程> [Animation] 两个动画帧间隔 256 ms
+[17:24:45.753] <主线程> [Page] 实例化：清空主页 UI，来源为空
+[17:24:45.767] <主线程> [Skin] 载入头像成功：Loader Skin Legacy
+[17:24:45.871] <初始化> [Java] 缓存中有 4 个可用的 Java：
+[17:24:45.875] <初始化> [Java]  - JRE 8 (8.0.51)：C:\Users\*****\AppData\Roaming\.minecraft\runtime\jre-legacy\bin\
+[17:24:45.875] <初始化> [Java]  - JDK 17 (17.0.17)：C:\Program Files\Eclipse Adoptium\jdk-17.0.17.10-hotspot\bin\
+[17:24:45.875] <初始化> [Java]  - JDK 21 (21.0.7)：C:\Users\*****\AppData\Roaming\.minecraft\runtime\java-runtime-delta\bin\
+[17:24:45.875] <初始化> [Java]  - JDK 25 (25.0.1)：C:\Users\*****\AppData\Roaming\.minecraft\runtime\java-runtime-epsilon\bin\
+[17:24:45.931] <主线程> [Minecraft] 启动按钮：Minecraft 版本：C:\Users\*****\AppData\Roaming\.minecraft\versions\1.21.11-Fabric 0.18.3\
+[17:24:45.945] <主线程> [Loader] 加载器 登录 状态改变：Loading
+[17:24:45.950] <L/登录> [Launch] 登录加载已开始
+[17:24:45.953] <L/登录> [Loader] 加载器 Loader Login Legacy 状态改变：Loading
+[17:24:45.956] <L/Loader Login Legacy> [Launch] 登录方式：离线（tczh）
+[17:24:45.959] <L/Loader Login Legacy> [Loader] 加载器 Loader Login Legacy 状态改变：Finished
+[17:24:45.967] <L/登录> [Launch] 登录加载已结束
+[17:24:45.967] <L/登录> [Loader] 加载器 登录 状态改变：Finished
+[17:24:45.979] <初始化> [Loader] 加载器 DlClientList Mojang 状态改变：Loading
+[17:24:45.987] <初始化> [Loader] 加载器 PCL 配置更新 状态改变：Loading
+[17:24:45.992] <TryClearTaskTemp> [System] 开始清理任务缓存文件夹
+[17:24:45.998] <TryClearTaskTemp> [System] 已清理任务缓存文件夹
+[17:24:46.001] <L/DlClientList Mojang> [Net] 发起网络请求（GET，https://launchermeta.mojang.com/mc/game/version_manifest.json），最大超时 10000
+[17:24:46.005] <Telemetry> [System] 匿名数据上报：启动
+[17:24:46.010] <L/DlClientList Mojang> [Start] 加载 DLL：CacheCow.Client.FileStore
+[17:24:46.010] <L/DlClientList Mojang> [System] 获取资源：CacheCow.Client.FileStore
+[17:24:46.048] <L/PCL 配置更新> [Server] 已读取本地缓存的配置：29
+[17:24:46.048] <L/PCL 配置更新> [Net] 发起网络请求（GET，https://pcl2-server-1253424809.file.myqcloud.com/notice.cfg{CDN}），最大超时 10000
+[17:24:46.097] <L/DlClientList Mojang> [Start] 加载 DLL：CacheCow.Common
+[17:24:46.097] <L/DlClientList Mojang> [System] 获取资源：CacheCow.Common
+[17:24:46.114] <主线程> [System] DPI：120，系统版本：Microsoft Windows NT 10.0.26220.0，PCL 位置：C:\Users\*****\Documents\Python编程\test\NEXT STUDIOS\Program Files\NEXT STATION\Resource Files\Games\Minecraft\Plain Craft Launcher 2.exe
+[17:24:46.190] <L/DlClientList Mojang> [Start] 加载 DLL：CacheCow.Client
+[17:24:46.190] <L/DlClientList Mojang> [System] 获取资源：CacheCow.Client
+[17:24:46.597] <L/PCL 配置更新> [Server] 本地公告编号：208，服务器公告：208|390|391|5|23，无需更新
+[17:24:46.616] <L/PCL 配置更新> [Server] 重要等级 0，更新公告 True
+[17:24:46.616] <L/PCL 配置更新> [System] 更新已开始，静默：True
+[17:24:46.616] <L/PCL 配置更新> [Loader] 加载器 PCL 配置更新 状态改变：Finished
+[17:24:46.633] <主线程> [Loader] 加载器 启动器更新 状态改变：Loading
+[17:24:46.640] <Invoke 83> [Loader] 加载器 下载更新文件 状态改变：Loading
+[17:24:46.651] <L/下载 80> [Net] 开始清理下载缓存
+[17:24:46.653] <L/下载 80> [Net] 下载缓存已清理
+[17:24:46.693] <下载 80/79/84#> [Download] Update.zip：开始，起始点 0，https://github.com/Meloong-Git/PCL/raw/main/%E6%9C%80%E6%96%B0%E6%AD%A3%E5%BC%8F%E7%89%88.zip
+[17:24:46.828] <主线程> [Report] FPS 0, 动画 0, 下载中 1（0 B/s）
+[17:24:46.848] <主线程> [Start] 加载 DLL：System.Net.Http.Formatting
+[17:24:46.848] <主线程> [System] 获取资源：System.Net.Http.Formatting
+[17:24:47.067] <L/DlClientList Mojang> [Download] Mojang 官方源加载耗时：1075ms，可优先使用官方源
+[17:24:47.096] <L/DlClientList Mojang> [Loader] 加载器 DlClientList Mojang 状态改变：Finished
+[17:24:48.010] <主线程> [Report] FPS 0, 动画 0, 下载中 1（0 B/s）
+[17:24:48.608] <主线程> [Control] 按下单选按钮：设置
+[17:24:48.773] <主线程> [Control] 切换主要页面：Setup, -1
+[17:24:48.776] <主线程> [Animation] 两个动画帧间隔 167 ms
+[17:24:50.638] <主线程> [Report] FPS 0, 动画 6, 下载中 1（0 B/s）
+[17:24:51.417] <主线程> [Control] 按下单选列表项：其他
+[17:24:51.658] <主线程> [Report] FPS 0, 动画 27, 下载中 1（0 B/s）
+[17:24:53.465] <主线程> [Control] 按下按钮：检查更新
+[17:24:53.470] <Invoke 361> [Loader] 加载器 PCL 配置更新 状态改变：Loading
+[17:24:53.470] <L/PCL 配置更新> [Server] 已读取本地缓存的配置：29
+[17:24:53.470] <L/PCL 配置更新> [Net] 发起网络请求（GET，https://pcl2-server-1253424809.file.myqcloud.com/notice.cfg{CDN}），最大超时 10000
+[17:24:53.491] <L/PCL 配置更新> [Server] 本地公告编号：208，服务器公告：208|390|391|5|23，无需更新
+[17:24:53.493] <L/PCL 配置更新> [Server] 重要等级 0，更新公告 True
+[17:24:53.493] <L/PCL 配置更新> [Loader] 加载器 PCL 配置更新 状态改变：Finished
+[17:24:53.494] <主线程> [UI] 弹出提示：正在检查更新，请稍候！
+[17:24:53.557] <主线程> [Control] 普通弹窗：发现更新！
+发现启动器更新，是否立即下载？
+[17:24:54.246] <主线程> [Report] FPS 0, 动画 0, 下载中 1（0 B/s）
+[17:24:54.864] <主线程> [Report] FPS 0, 动画 0, 下载中 1（0 B/s）
+[17:24:55.253] <主线程> [Control] 按下按钮：更新！冲！
+[17:24:55.254] <Invoke 361> [Control] 普通弹框返回：1
+[17:24:55.266] <主线程> [UI] 弹出提示：PCL 正在下载更新，更新结束时将自动重启，请稍候！
+[17:25:00.182] <主线程> [Report] FPS 0, 动画 0, 下载中 1（0 B/s）
+[17:25:01.737] <下载 80/79/84#> [Download] Update.zip：出错，已超时（15000ms），IP：127.0.0.1
+[17:25:01.755] <下载 80/79/406#> [Download] Update.zip：开始，起始点 0，https://pcl2-server-1253424809.file.myqcloud.com/update/Publi3.zip?sign=1775208287-15ee0f62-0-a5cee63ba75ac9ad646120c0666d827f
+[17:25:01.837] <下载 80/79/406#> [Download] Update.zip：文件大小 2451948（2.34 M）
+[17:25:02.153] <NetManager StatRefresher> [Download] 速度下限已提升到 353 K
+[17:25:02.253] <NetManager StatRefresher> [Download] 速度下限已提升到 380 K
+[17:25:02.353] <NetManager StatRefresher> [Download] 速度下限已提升到 544 K
+[17:25:02.453] <NetManager StatRefresher> [Download] 速度下限已提升到 625 K
+[17:25:02.553] <NetManager StatRefresher> [Download] 速度下限已提升到 707 K
+[17:25:02.652] <NetManager StatRefresher> [Download] 速度下限已提升到 803 K
+[17:25:02.753] <NetManager StatRefresher> [Download] 速度下限已提升到 857 K
+[17:25:02.853] <NetManager StatRefresher> [Download] 速度下限已提升到 898 K
+[17:25:03.252] <NetManager StatRefresher> [Download] 速度下限已提升到 982 K
+[17:25:03.354] <NetManager StatRefresher> [Download] 速度下限已提升到 1.03 M
+[17:25:03.453] <NetManager StatRefresher> [Download] 速度下限已提升到 1.09 M
+[17:25:04.004] <下载 80/79/406#> [Download] Update.zip：已完成
+[17:25:04.004] <下载 80/79/406#> [Loader] 加载器 下载更新文件 状态改变：Finished
+[17:25:04.008] <下载 80/79/406#> [Loader] 加载器 安装更新 状态改变：Loading
+[17:25:04.015] <L/安装更新> [System] 无需清理目标更新文件：C:\Users\*****\Documents\Python编程\test\NEXT STUDIOS\Program Files\NEXT STATION\Resource Files\Games\Minecraft\PCL\Plain Craft Launcher 2.exe
+[17:25:04.197] <L/安装更新> [System] 更新文件解压完成
+[17:25:04.199] <L/安装更新> [System] 更新程序启动，参数：--update 64576 "Plain Craft Launcher 2.exe" "Plain Craft Launcher 2.exe" True
+[17:25:04.204] <L/安装更新> [System] 启动进程：C:\Users\*****\Documents\Python编程\test\NEXT STUDIOS\Program Files\NEXT STATION\Resource Files\Games\Minecraft\PCL\Plain Craft Launcher 2.exe --update 64576 "Plain Craft Launcher 2.exe" "Plain Craft Launcher 2.exe" True
+[17:25:11.098] <主线程> [Animation] 两个动画帧间隔 107 ms
+[17:25:11.991] <主线程> [System] 收到置顶信息：7477040
+[17:25:11.997] <主线程> [System] 窗口已置顶，位置：(318.4, 136.8), 900 x 550.4
+[17:25:12.131] <主线程> [System] 收到关闭指令
+[17:25:12.131] <L/安装更新> [System] 已由于更新强制结束程序
+[17:25:12.132] <L/安装更新> [Loader] 加载器 安装更新 状态改变：Finished
+[17:25:12.133] <L/安装更新> [Loader] 加载器 启动器更新 状态改变：Finished
+[17:25:12.385] <主线程> [System] 程序已退出，返回值：Success
