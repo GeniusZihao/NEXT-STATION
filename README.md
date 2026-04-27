@@ -1,4 +1,4 @@
-# NEXT-STATION
+# NEXT STATION
 次世代游戏中心，专注于提供一站式游戏体验。
 
 基于Python 3、PyQt5与QFluentWidgets打造，拥有Fluent Design。
