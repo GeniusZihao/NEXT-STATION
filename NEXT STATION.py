@@ -168,7 +168,7 @@ def kill_miniworld_process():
 
 def check_license_expire():
     global minecraft_pass, miniworld_pass, config_data
-    now = get_now_timestamp()
+    现在 = get_now_timestamp()
     mc_expired = False
     mini_expired = False
 
@@ -324,16 +324,14 @@ class SettingsPage(BasePage):
         self.page1 = BasePage("Personalize.ui", self.stacked)
         self.page2 = BasePage("Performance.ui", self.stacked)
         self.page3 = BasePage("Security.ui", self.stacked)
-        self.page4 = BasePage("Cloud.ui", self.stacked)
-        self.page5 = BasePage("Help.ui", self.stacked)
-        self.page6 = BasePage("AboutSub.ui", self.stacked)
+        self.page4 = BasePage("Help.ui", self.stacked)
+        self.page5 = BasePage("AboutSub.ui", self.stacked)
 
         self.stacked.addWidget(self.page1)
         self.stacked.addWidget(self.page2)
         self.stacked.addWidget(self.page3)
         self.stacked.addWidget(self.page4)
         self.stacked.addWidget(self.page5)
-        self.stacked.addWidget(self.page6)
 
         # 自动启动多选框
         self.cb_auto_mc = CheckBox("开机自动启动 Minecraft", self.page2)
@@ -373,7 +371,7 @@ class SettingsPage(BasePage):
         card_h = 70
         space = 10
 
-        self.card1 = Win11SettingCard(FIF.PALETTE, "个性化", "背景与主题色", self.page_cards)
+        self.card1 = Win11SettingCard(FIF.PALETTE, "个性化", "背景、主题色", self.page_cards)
         self.card1.setGeometry(20, 70, card_w, card_h)
 
         self.card2 = Win11SettingCard(FIF.SPEED_HIGH, "性能", "自动化配置", self.page_cards)
@@ -382,21 +380,17 @@ class SettingsPage(BasePage):
         self.card3 = Win11SettingCard(MyIcon.SHIELD, "账户与安全", "账户设置与密码保护", self.page_cards)
         self.card3.setGeometry(20, 70+(card_h+space)*2, card_w, card_h)
 
-        self.card4 = Win11SettingCard(FIF.CLOUD, "云服务", "云端同步、在线账户与PLAY IN EVERYWHERE", self.page_cards)
+        self.card4 = Win11SettingCard(FIF.HELP, "帮助", "使用说明", self.page_cards)
         self.card4.setGeometry(20, 70+(card_h+space)*3, card_w, card_h)
 
-        self.card5 = Win11SettingCard(FIF.HELP, "帮助", "使用说明", self.page_cards)
+        self.card5 = Win11SettingCard(FIF.INFO, "关于", "版本信息", self.page_cards)
         self.card5.setGeometry(20, 70+(card_h+space)*4, card_w, card_h)
-
-        self.card6 = Win11SettingCard(FIF.INFO, "关于", "版本信息", self.page_cards)
-        self.card6.setGeometry(20, 70+(card_h+space)*5, card_w, card_h)
 
         self.card1.clicked.connect(lambda: self._goto(1, "个性化"))
         self.card2.clicked.connect(lambda: self._goto(2, "性能"))
         self.card3.clicked.connect(lambda: self._goto(3, "安全"))
-        self.card4.clicked.connect(lambda: self._goto(4, "云服务"))
-        self.card5.clicked.connect(lambda: self._goto(5, "帮助"))
-        self.card6.clicked.connect(lambda: self._goto(6, "关于"))
+        self.card4.clicked.connect(lambda: self._goto(4, "帮助"))
+        self.card5.clicked.connect(lambda: self._goto(5, "关于"))
 
         self.page1.choose_color.clicked.connect(self.open_fluent_color_dialog)
         self.page1.dark_mode_button = SwitchButton(self.page1)
@@ -602,7 +596,7 @@ class ManagePage(BasePage):
 
     def login_admin(self):
         global user
-        if self.PasswordLineEdit.text().strip() == "114514":  # 管理员密码，开源代码将使用伪密码，将此密码输入至发行版无法使用。
+        if self.PasswordLineEdit.text().strip() == "12345678":   #此为开源版伪密码，在发行版中输入此密码无效
             user = "admin"
             self.minecraft_combobox.setEnabled(True)
             self.miniworld_combobox.setEnabled(True)
