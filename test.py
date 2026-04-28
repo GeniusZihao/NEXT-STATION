@@ -602,7 +602,7 @@ class ManagePage(BasePage):
 
     def login_admin(self):
         global user
-        if self.PasswordLineEdit.text().strip() == "Z123456!":
+        if self.PasswordLineEdit.text().strip() == "114514":  # 管理员密码，开源代码将使用伪密码，将此密码输入至发行版无法使用。
             user = "admin"
             self.minecraft_combobox.setEnabled(True)
             self.miniworld_combobox.setEnabled(True)
