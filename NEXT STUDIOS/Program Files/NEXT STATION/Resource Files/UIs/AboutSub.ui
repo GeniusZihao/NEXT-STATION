@@ -19,14 +19,14 @@
      <x>20</x>
      <y>50</y>
      <width>431</width>
-     <height>91</height>
+     <height>101</height>
     </rect>
    </property>
    <property name="text">
     <string>NEXT STATION
 POWERBY PyQt5 Qt Designer PyQt-Fluent-Widgets Python3
 版本号:1.1.1.26.04.22.dev
-构建号:1.1.1.30.devenlop
+构建号:2.0.0.80.dev
 Copyright 2026 Genius Zihao All Rights Reserved.</string>
    </property>
   </widget>

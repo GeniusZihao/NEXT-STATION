@@ -291,15 +291,6 @@ class HomePage(BasePage):
         else:
             self.wellcome_label.setText(f"欢迎使用NEXT STATION，尊敬的{username}。")
 
-# ===================== 最终干净版 SettingsPage =====================
-# ===================== 最终干净版 SettingsPage =====================
-# ===================== 最终覆盖版 SettingsPage =====================
-# ===================== 终极暴力显隐版 SettingsPage =====================
-# ===================== 最终恢复UI版 SettingsPage =====================
-# ===================== 最终恢复UI版 SettingsPage + 性能页下拉框 =====================
-# ===================== 性能页：多选框版（自动同步时间 + 自动高性能） =====================
-# ===================== 最终完整版 SettingsPage =====================
-# ===================== 最终完整版 SettingsPage（全修复） =====================
 class SettingsPage(BasePage):
     def __init__(self, parent=None):
         super().__init__("Settings_home.ui", parent)

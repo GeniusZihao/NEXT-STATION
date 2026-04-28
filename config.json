@@ -1,10 +1,10 @@
 {
     "username": "",
-    "minecraft_pass": "无",
+    "minecraft_pass": "UVIP",
     "miniworld_pass": "无",
-    "ultimate_extras": false,
-    "minecraft_activate_time": 0,
-    "minecraft_expire_time": 0,
+    "ultimate_extras": true,
+    "minecraft_activate_time": 1777380172,
+    "minecraft_expire_time": 88177293772,
     "miniworld_activate_time": 0,
     "miniworld_expire_time": 0,
     "password": null

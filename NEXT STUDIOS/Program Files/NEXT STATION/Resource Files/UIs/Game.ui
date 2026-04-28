@@ -52,11 +52,62 @@
     <string>...</string>
    </property>
   </widget>
+  <widget class="LineEdit" name="key_edit">
+   <property name="geometry">
+    <rect>
+     <x>350</x>
+     <y>563</y>
+     <width>231</width>
+     <height>21</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="BodyLabel" name="cdkey_time_label_3">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>560</y>
+     <width>341</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>使用10位密钥激活游戏（将联网校验激活密钥）：</string>
+   </property>
+  </widget>
+  <widget class="PushButton" name="key_ok_btu">
+   <property name="geometry">
+    <rect>
+     <x>590</x>
+     <y>564</y>
+     <width>81</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>确认</string>
+   </property>
+  </widget>
  </widget>
  <customwidgets>
   <customwidget>
    <class>TitleLabel</class>
    <extends>QLabel</extends>
+   <header>qfluentwidgets</header>
+  </customwidget>
+  <customwidget>
+   <class>BodyLabel</class>
+   <extends>QLabel</extends>
+   <header>qfluentwidgets</header>
+  </customwidget>
+  <customwidget>
+   <class>PushButton</class>
+   <extends>QPushButton</extends>
+   <header>qfluentwidgets</header>
+  </customwidget>
+  <customwidget>
+   <class>LineEdit</class>
+   <extends>QLineEdit</extends>
    <header>qfluentwidgets</header>
   </customwidget>
   <customwidget>

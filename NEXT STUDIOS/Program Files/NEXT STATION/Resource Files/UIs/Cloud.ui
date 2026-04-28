@@ -13,24 +13,11 @@
   <property name="windowTitle">
    <string>Form</string>
   </property>
-  <widget class="SubtitleLabel" name="cdkey_time_label">
-   <property name="geometry">
-    <rect>
-     <x>20</x>
-     <y>40</y>
-     <width>221</width>
-     <height>31</height>
-    </rect>
-   </property>
-   <property name="text">
-    <string>存档云备份</string>
-   </property>
-  </widget>
   <widget class="BodyLabel" name="cdkey_time_label_3">
    <property name="geometry">
     <rect>
      <x>20</x>
-     <y>70</y>
+     <y>50</y>
      <width>701</width>
      <height>31</height>
     </rect>
@@ -39,11 +26,11 @@
     <string>将您的Minecraft存档上传到云端服务器，即可实现跨设备存档互通。</string>
    </property>
   </widget>
-  <widget class="ComboBox" name="minecraft_combobox">
+  <widget class="ComboBox" name="server_cloud_combobox">
    <property name="geometry">
     <rect>
      <x>170</x>
-     <y>108</y>
+     <y>88</y>
      <width>211</width>
      <height>41</height>
     </rect>
@@ -53,7 +40,7 @@
    <property name="geometry">
     <rect>
      <x>20</x>
-     <y>110</y>
+     <y>90</y>
      <width>201</width>
      <height>31</height>
     </rect>
@@ -62,16 +49,60 @@
     <string>自动备份上传频率：</string>
    </property>
   </widget>
+  <widget class="PrimaryPushButton" name="server_cloud_ok_btu">
+   <property name="geometry">
+    <rect>
+     <x>390</x>
+     <y>95</y>
+     <width>81</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>确定</string>
+   </property>
+  </widget>
+  <widget class="PushButton" name="ping_server_btu">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>140</y>
+     <width>171</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>检查服务器连通性</string>
+   </property>
+  </widget>
+  <widget class="PrimaryPushButton" name="server_help_btu">
+   <property name="geometry">
+    <rect>
+     <x>200</x>
+     <y>140</y>
+     <width>111</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>疑难解答</string>
+   </property>
+  </widget>
  </widget>
  <customwidgets>
   <customwidget>
-   <class>SubtitleLabel</class>
+   <class>BodyLabel</class>
    <extends>QLabel</extends>
    <header>qfluentwidgets</header>
   </customwidget>
   <customwidget>
-   <class>BodyLabel</class>
-   <extends>QLabel</extends>
+   <class>PrimaryPushButton</class>
+   <extends>QPushButton</extends>
+   <header>qfluentwidgets</header>
+  </customwidget>
+  <customwidget>
+   <class>PushButton</class>
+   <extends>QPushButton</extends>
    <header>qfluentwidgets</header>
   </customwidget>
   <customwidget>
